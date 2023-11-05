@@ -1,0 +1,22 @@
+A to put the images for readme's at least temporarily
+
+Welcome to the SHARK wiki!
+![koboldcpp-expected-error](https://github.com/one-lithe-rune/SHARK/assets/121311569/601f53dc-35e9-4027-9180-baa61d2393ba)
+![koboldcpp-generated-image](https://github.com/one-lithe-rune/SHARK/assets/121311569/9a2b3c08-648f-4787-b74f-99be2dd5e775)
+![koboldcpp-generate-images-cog](https://github.com/one-lithe-rune/SHARK/assets/121311569/4287ecc5-f29f-4c03-8f5a-abeaf31b0442)
+![koboldcpp-add-image-button](https://github.com/one-lithe-rune/SHARK/assets/121311569/846c7883-4a83-4458-a56a-bd9f93ca354c)
+![koboldcpp-change-endpoint-hostname](https://github.com/one-lithe-rune/SHARK/assets/121311569/c6541dea-0f85-417a-b661-fdf4dc40d05f)
+![koboldcpp-change-endpoint-port](https://github.com/one-lithe-rune/SHARK/assets/121311569/f8848b7b-6fc9-4cf7-80eb-5c312f332fd9)
+![koboldcpp-entering-extra-image-styles](https://github.com/one-lithe-rune/SHARK/assets/121311569/4aab9794-7a77-46d7-bdda-43df570ad19a)
+![koboldcpp-expected-error](https://github.com/one-lithe-rune/SHARK/assets/121311569/8f43e63a-d1a3-47e2-8141-9ba3794be028)
+![koboldcpp-generated-image](https://github.com/one-lithe-rune/SHARK/assets/121311569/4e9f3752-f349-4cba-bc6a-f85f8dc79b10)
+![koboldcpp-generate-images-cog](https://github.com/one-lithe-rune/SHARK/assets/121311569/ec0213c4-4f70-4802-9d6c-cc96914e2510)
+![koboldcpp-generating-image](https://github.com/one-lithe-rune/SHARK/assets/121311569/bb1c9efd-79ac-478e-b726-b25b82ef2186)
+![koboldcpp-image-selected](https://github.com/one-lithe-rune/SHARK/assets/121311569/2ca4c0a4-3889-4ef5-8a09-30084fb34081)
+![koboldcpp-setting-autogenerate](https://github.com/one-lithe-rune/SHARK/assets/121311569/ae221a46-ba68-499b-a519-c8f290bbbeae)
+![koboldcpp-setting-image-generation-method](https://github.com/one-lithe-rune/SHARK/assets/121311569/6ebc8ba7-1469-442a-93a7-5626a094ddf1)
+![koboldcpp-settings-button](https://github.com/one-lithe-rune/SHARK/assets/121311569/10692d79-e89f-4fdf-87ba-82f3d78ed49d)
+![shark-api-startup](https://github.com/one-lithe-rune/SHARK/assets/121311569/c3f7fc1a-c8e2-467d-afe6-365638d6823a)
+![shark-output-dir](https://github.com/one-lithe-rune/SHARK/assets/121311569/66173030-2324-415c-a236-ef3fcd73e6ed)
+![shark-output-gallery](https://github.com/one-lithe-rune/SHARK/assets/121311569/9303ca85-2594-4a8c-97a2-fbd72337980b)
+![koboldcpp-generate-images-styles](https://github.com/one-lithe-rune/SHARK/assets/121311569/55cd1c55-a059-4b54-9293-63d66a32368e)
