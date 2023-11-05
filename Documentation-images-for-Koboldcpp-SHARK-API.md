@@ -1,4 +1,4 @@
-A to put the images for readme's at least temporarily
+These are images needed for the Kolboldcpp/API documentation added in (TBD)
 
 Welcome to the SHARK wiki!
 ![koboldcpp-expected-error](https://github.com/one-lithe-rune/SHARK/assets/121311569/601f53dc-35e9-4027-9180-baa61d2393ba)
@@ -20,3 +20,4 @@ Welcome to the SHARK wiki!
 ![shark-output-dir](https://github.com/one-lithe-rune/SHARK/assets/121311569/66173030-2324-415c-a236-ef3fcd73e6ed)
 ![shark-output-gallery](https://github.com/one-lithe-rune/SHARK/assets/121311569/9303ca85-2594-4a8c-97a2-fbd72337980b)
 ![koboldcpp-generate-images-styles](https://github.com/one-lithe-rune/SHARK/assets/121311569/55cd1c55-a059-4b54-9293-63d66a32368e)
+![koboldcpp-with-images-generated-in-SHARK](https://github.com/one-lithe-rune/SHARK/assets/121311569/bb97bad0-fdf5-4922-a2cc-4f327f2760db)
